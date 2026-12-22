@@ -1,0 +1,5 @@
+# 原始 Notebook 的成功載入紀錄所列三項版本
+# 以 Google Colab 為執行環境；其他 Colab 預裝套件依環境提供。
+ultralytics==8.4.241
+huggingface_hub==1.33.0
+lap==0.5.14
