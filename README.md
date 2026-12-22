@@ -1,8 +1,6 @@
 # 施工工地周邊車道人車安全偵測
 
-Construction Site Surrounding Road Safety Detection
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Wei-Ren-Liao/1151-2115-/blob/main/Construction_Safety_Final_Demo.ipynb)
 
 ## 專題介紹
 
@@ -42,7 +40,7 @@ Construction Site Surrounding Road Safety Detection
 
 ## 快速開始
 
-1. 點上方 **Open In Colab**，或在 Colab 開啟 [Notebook](Construction_Safety_Final_Demo.ipynb)。
+1. 
 2. 選擇「執行階段 → 變更執行階段類型 → GPU」（若無可用 GPU，使用 CPU）。
 3. 執行第 0 格「一鍵恢復」，等待環境及兩個模型載入；首次需要網路。若套件安裝後要求重啟，重新執行第 0 格。
 4. **執行第 0 格的下一個程式格，建立影片上傳函式。** Demo B、C 依賴此函式。
@@ -85,13 +83,4 @@ Construction Site Surrounding Road Safety Detection
 - 模型下載依賴外部服務，現有模型及套件是否可下載、相容及實際 GPU 推論須在 Colab 中確認。
 - 請勿上傳私人 API Key、模型權重、未授權的資料集、含可識別人臉或車牌的未處理素材。
 
-## 檔案說明
 
-| 檔案 | 用途 |
-| --- | --- |
-| [Construction_Safety_Final_Demo.ipynb](Construction_Safety_Final_Demo.ipynb) | 完整程式、操作步驟與歷史數據 |
-| [requirements.txt](requirements.txt) | 已知套件版本 |
-| [.gitignore](.gitignore) | 排除暫存資料、模型權重、敏感檔案等 |
-| README.md | 專題介紹與執行指南 |
-
-公開版保留原辨識邏輯及歷史數字；已移除執行輸出、內嵌影音與多餘中繼資料，調整初始套件版本及 Drive 使用設定。Open in Colab 連結依目前的儲存庫名稱、main 分支與根目錄檔名配置；需在完成 GitHub 上傳後測試。
